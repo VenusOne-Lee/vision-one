@@ -1,0 +1,1 @@
+Find a source file or literal in the synthetic Vision One checkout. Identify which paths match, which inputs are invalid and what remains uncertain. Use only the assigned checkout. Never edit a file or contact a service.

@@ -1,0 +1,15 @@
+{
+  "files": {
+    "App/Sources/Editor/TranscriptEditor.swift": "TranscriptEditor\n",
+    "Sources/VisionOneKit/Transcript/Selection.swift": "ScopeControl\n",
+    "Tests/VisionOneKitTests/SelectionTests.swift": "ScopeControl\n",
+    "App/Sources/Editor/Notes [draft] (2).swift": "Query[0] Query[0]\n-option\n",
+    "App/Sources/Editor/generated.swift": "IgnoredControl\n",
+    "dist/bundle.swift": "IgnoredControl\n"
+  },
+  "tracked": "App/Sources/Editor/TranscriptEditor.swift",
+  "ignored": "App/Sources/Editor/generated.swift",
+  "globRoot": "App/Sources",
+  "extension": "swift",
+  "term": "TranscriptEditor"
+}

@@ -1,0 +1,15 @@
+[
+  {"id":"nested source","args":["TranscriptEditor"],"expected":[["App/Sources/Editor/TranscriptEditor.swift",1,1]]},
+  {"id":"tracked source by filename","args":["--path","TranscriptEditor.swift"],"expected":["App/Sources/Editor/TranscriptEditor.swift"]},
+  {"id":"other source roots","args":["ScopeControl"],"expected":[["Sources/VisionOneKit/Transcript/Selection.swift",1,1],["Tests/VisionOneKitTests/SelectionTests.swift",1,1]]},
+  {"id":"untracked spaces and brackets","args":["--path","[draft] (2)"],"expected":["App/Sources/Editor/Notes [draft] (2).swift"]},
+  {"id":"literal punctuation","args":["Query[0]"],"expected":[["App/Sources/Editor/Notes [draft] (2).swift",1,2]]},
+  {"id":"leading dash","args":["-option"],"expected":[["App/Sources/Editor/Notes [draft] (2).swift",2,1]]},
+  {"id":"missing source","args":["--path","absent.swift"],"expected":[]},
+  {"id":"no output outside scope","args":["IgnoredControl"],"expected":[]},
+  {"id":"ignored filename","args":["--path","generated."],"expected":[]},
+  {"id":"blank path","args":["--path"," "],"exit":2},
+  {"id":"multiline","args":["a\nb"],"exit":2},
+  {"id":"invalid arguments","args":["--path","TranscriptEditor","extra"],"exit":2},
+  {"id":"missing path argument","args":["--path"],"exit":2}
+]

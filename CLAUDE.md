@@ -17,3 +17,7 @@ A free, open source (MIT) native macOS screen recorder with a transcript-first A
 - **Design.** gstack's design skills (`/design-consultation`, `/design-shotgun`, `/design-review`, `/plan-design-review`) must keep to `docs/DESIGN.md`: no new palette outside the Appearance presets, no dark look besides Studio, no green, orange only for live recording.
 - **Scope.** `/office-hours` and `/plan-ceo-review` may suggest scope. The v0.1 / v0.2 / v0.3 plan in the README and Lee's scope doc decide.
 - **Team mode** is optional. Never run `gstack-team-init required`.
+
+## Source discovery
+
+Follow [AGENTS.md](AGENTS.md#source-discovery) and the [source lookup skill](.agents/skills/source-lookup/SKILL.md). Pass a quoted filename fragment or code literal. Never assume a missing path authorizes a new file.
